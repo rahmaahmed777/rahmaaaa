@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>متابعة درجات الطلاب</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>متابعة درجات الطلاب</h1>
+        <p>تسجيل بيانات الطلاب ومراجعة النتائج</p>
+    </header>
+
+    <main>
+
+        <section class="form-section">
+
+            <h2>بيانات طالب جديد</h2>
+
+            <div class="form-grid">
+
+                <div>
+                    <label for="studentName">اسم الطالب</label>
+                    <input type="text" id="studentName" placeholder="اسم الطالب">
+                </div>
+
+                <div>
+                    <label for="attendance">نسبة الحضور</label>
+                    <input type="number" id="attendance" min="0" max="100" step="any">
+                </div>
+
+                <div>
+                    <label for="subject1">المادة الأولى</label>
+                    <input type="number" id="subject1" min="0" max="100" step="any">
+                </div>
+
+                <div>
+                    <label for="subject2">المادة الثانية</label>
+                    <input type="number" id="subject2" min="0" max="100" step="any">
+                </div>
+
+                <div>
+                    <label for="subject3">المادة الثالثة</label>
+                    <input type="number" id="subject3" min="0" max="100" step="any">
+                </div>
+
+            </div>
+
+            <button type="button" id="addStudentBtn">حفظ بيانات الطالب</button>
+
+            <p id="errorMessage" hidden></p>
+            <p id="successMessage" hidden></p>
+
+        </section>
+
+        <section class="students-section">
+
+            <h2>بيانات الطلاب المسجلين</h2>
+
+            <p id="studentCount">عدد الطلاب: 0</p>
+
+            <div class="table-container">
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>الاسم</th>
+                            <th>المادة 1</th>
+                            <th>المادة 2</th>
+                            <th>المادة 3</th>
+                            <th>الحضور</th>
+                            <th>المتوسط</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="studentsList">
+                        <tr>
+                            <td colspan="6">لا توجد بيانات حتى الآن</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+            </div>
+
+        </section>
+
+        <section class="mercy-section">
+
+            <h2>نتائج لجنة الرأفة</h2>
+
+            <p>
+                يتم تحديد الطلاب الذين يتراوح متوسط درجاتهم
+                بين 40 و49 وإضافة خمس درجات لمتوسط كل طالب مستحق.
+            </p>
+
+            <button type="button" id="mercyBtn">عرض تقرير الرأفة</button>
+
+            <div id="mercyReport">
+                <p>لم يتم إعداد التقرير حتى الآن.</p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Student Grades System</p>
+    </footer>
+
+</body>
+</html>
